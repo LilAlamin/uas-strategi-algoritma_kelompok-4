@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv_docx/
+.DS_Store
+*.zip
+*.docx
+generate_docx.py
+fix_laporan_docx.py
+LAPORAN_SK07_TEMPLATE.md
